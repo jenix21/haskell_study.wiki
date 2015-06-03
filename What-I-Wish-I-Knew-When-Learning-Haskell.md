@@ -94,4 +94,17 @@ Test-Suite test
       mylibrary == 0.1
 ```
 
+cabal sandbox 환경에서 executable 실행.
+```haskell
+$ cabal run
+$ cabal run <name>
+```
+cabal sandbox 환경에서 GHCi 실행하면서 library 로드.
+```haskell
+$ cabal repl
+$ cabal repl <name>
+```
+`<name>` metavariable 은 카발 파일에 선언된 실행파일이나 라이브러리 이름이며,
+명확하게 `exe:<name>` 혹은 `lib:<name>` 와 같이 prefix 를 붙일 수 있다.
+
 [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
