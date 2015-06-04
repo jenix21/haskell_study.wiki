@@ -7,7 +7,7 @@ $ cabal install parsec           # latest version
 $ cabal install parsec==3.1.5    # exact version
 ```
 
-```shell
+```haskell
 --- 패키지 빌드하기
 $ cabal get parsec    # fetch source
 $ cd parsec-3.1.5
@@ -17,12 +17,12 @@ $ cabal build
 $ cabal install
 ```
 
-```shell
+```haskell
 --- 패키지 인덱스 업데이트
 $ cabal update
 ```
 
-```shell
+```haskell
 --- 새로운 프로젝트 시작
 $ cabal init
 $ cabal configure
@@ -33,14 +33,14 @@ configure 옵션을 주면 새로운 프로젝트를 위한 `.cabal`이 생성�
 * python 의 virtualenv 처럼 global package index 로 부터 독립된 프로젝트 레벨의 패키지 환경 제공.
 * 프로젝트 루트의 `./.cabal-sandbox` 에 저장.
 
-```shell
+```haskell
 $ cabal sandbox init --- sandbox 생성
 $ cabal sandbox delete --- 삭제
 ```
 
 프로젝트의 작업 디렉토리에서 sandbox 가 설정된 상태에서 cabal 명령을 실행하면 local package index 만 변경된다.
 
-```shell
+```haskell
 --- cabal file 로 부터 sandbox 에 dependencies 설치하기
 $ cabal install --only-dependencies
 --- -j 옵션으로 병렬빌드
@@ -54,7 +54,7 @@ cabal file 을 보면 패키지가 제공하는 두 개의 엔트리 포인트�
 * library : 하나만 정의 가능.
   * exposed-modules : 패키지 설치시 어떤 모듈이 public 인지 명시.
 
-```cabal
+```haskell
 name:               mylibrary
 version:            0.1
 cabal-version:      >= 1.10
@@ -95,12 +95,12 @@ Test-Suite test
 ```
 
 cabal sandbox 환경에서 executable 실행.
-```shell
+```haskell
 $ cabal run
 $ cabal run <name>
 ```
 cabal sandbox 환경에서 GHCi 실행하면서 library 로드.
-```shell
+```haskell
 $ cabal repl
 $ cabal repl <name>
 ```
@@ -108,10 +108,17 @@ $ cabal repl <name>
 명확하게 `exe:<name>` 혹은 `lib:<name>` 와 같이 prefix 를 붙일 수 있다.
 
 build 명령으로 `./dist/build` 에 패키지를 빌드 할 수 있음.
-```shell
+```haskell
 $ cabal build 
 ```
 
+테스트를 돌리기 위해선 패키지가 `--enable-tests` 로 재설정되어야 하고, `Test-Suite`의 `build-depends`가 설치되어 있어야 한다.
 
+```haskell
+$ cabal install --only-dependencies --enable-tests
+$ cabal configure --enable-tests
+$ cabal test
+$ cabal test <name>
+```
 
 [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
