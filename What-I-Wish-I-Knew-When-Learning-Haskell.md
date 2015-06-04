@@ -8,7 +8,7 @@ $ cabal install parsec==3.1.5    # exact version
 ```
 
 ```bash
---- 패키지 빌드하기
+# 패키지 빌드하기
 $ cabal get parsec    # fetch source
 $ cd parsec-3.1.5
 
@@ -18,12 +18,12 @@ $ cabal install
 ```
 
 ```bash
---- 패키지 인덱스 업데이트
+# 패키지 인덱스 업데이트
 $ cabal update
 ```
 
 ```bash
---- 새로운 프로젝트 시작
+# 새로운 프로젝트 시작
 $ cabal init
 $ cabal configure
 ```
@@ -34,16 +34,16 @@ configure 옵션을 주면 새로운 프로젝트를 위한 `.cabal`이 생성�
 * 프로젝트 루트의 `./.cabal-sandbox` 에 저장.
 
 ```bash
-$ cabal sandbox init --- sandbox 생성
-$ cabal sandbox delete --- 삭제
+$ cabal sandbox init # sandbox 생성
+$ cabal sandbox delete # 삭제
 ```
 
 프로젝트의 작업 디렉토리에서 sandbox 가 설정된 상태에서 cabal 명령을 실행하면 local package index 만 변경된다.
 
 ```bash
---- cabal file 로 부터 sandbox 에 dependencies 설치하기
+# cabal file 로 부터 sandbox 에 dependencies 설치하기
 $ cabal install --only-dependencies
---- -j 옵션으로 병렬빌드
+# -j 옵션으로 병렬빌드
 $ cabal install -j4 --only-dependencies
 ```
 
