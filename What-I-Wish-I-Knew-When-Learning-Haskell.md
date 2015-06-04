@@ -1,7 +1,7 @@
 # Basics
 ## cabal
 빌드 시스템 + 패키지 매니저
-```bash
+```shell
 # parsec 설치하기
 $ cabal install parsec           # latest version
 $ cabal install parsec==3.1.5    # exact version
