@@ -121,4 +121,10 @@ $ cabal test
 $ cabal test <name>
 ```
 
+sandbox 를 위해 설정된 GHC 환경 변수를 사용하는 shell 명령어를 실행.
+```bash
+$ cabal exec 
+$ cabal exec sh # launch a shell with GHC sandbox path set.
+```
+
 [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
