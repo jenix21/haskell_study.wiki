@@ -127,4 +127,24 @@ $ cabal exec
 $ cabal exec sh # launch a shell with GHC sandbox path set.
 ```
 
+로컬 프로젝트를 위해 haddock documentation 을 빌드할 수 있다. `./dist` 에 생성된다.
+```bash
+$ cabal haddock
+```
+
+로컬 프로젝트의 라이브러리를 sandbox 로 보내고 싶을 때, `add-source` 명령어 사용.
+```bash
+$ cabal sandbox add-source /path/to/project
+```
+
+현재 sandbox 의 패키지 상태를 저장할 수 있음.
+```bash
+$ cabal freeze // cabal.config 생성
+$ cat cabal.config
+constraints: mtl ==2.2.1,
+             text ==1.1.1.3,
+             transformers ==0.4.1.0
+```
+
+
 [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
