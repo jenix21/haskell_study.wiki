@@ -147,7 +147,14 @@ constraints: mtl ==2.2.1,
              transformers ==0.4.1.0
 ```
 
+`cabal repl` 이나 `cabal run` 도 유용하지만, 쉘에서 수동으로 실행하고 싶은 경우.
 
+현재 디렉토리에서 패키지 데이터베이스를 찾고, 적절한 플래그로 실행함.
+```bash
+alias ghc-sandbox="ghc -no-user-package-db -package-db .cabal-sandbox/*-packages.conf.d"
+alias ghci-sandbox="ghci -no-user-package-db -package-db .cabal-sandbox/*-packages.conf.d"
+alias runhaskell-sandbox="runhaskell -no-user-package-db -package-db .cabal-sandbox/*-packages.conf.d"
+```
 
 
 [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
