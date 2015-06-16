@@ -99,7 +99,8 @@ cabal sandbox 환경에서 executable 실행.
 $ cabal run
 $ cabal run <name>
 ```
-cabal sandbox 환경에서 GHCi 실행하면서 library 로드.
+GHCi 을 실행하면서, cabal sandbox 환경에 설치된 라이브러리들을 함께 로딩함.
+(현재 sandox 의 라이브러리들을 GHCi에서 쓸 경우)
 ```bash
 $ cabal repl
 $ cabal repl <name>
@@ -145,6 +146,8 @@ constraints: mtl ==2.2.1,
              text ==1.1.1.3,
              transformers ==0.4.1.0
 ```
+
+
 
 
 [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
