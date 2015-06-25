@@ -1,1 +1,1 @@
-Welcome to the haskell_study wiki!
+http://e.xtendo.org/haskell/ko/why/
