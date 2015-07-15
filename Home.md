@@ -3,3 +3,5 @@
 [Small Crash-Course for Haskell](http://www.reddit.com/r/haskell/comments/3brzvz/small_crashcourse_for_haskell/)
 
 [Haskell Tutorial: An Introduction to Client-Side Apps](https://www.airpair.com/haskell/posts/haskell-tutorial-introduction-to-web-apps)
+
+[haste-compiler](https://github.com/joelburget/haste-compiler)
