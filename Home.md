@@ -5,3 +5,5 @@
 [Haskell Tutorial: An Introduction to Client-Side Apps](https://www.airpair.com/haskell/posts/haskell-tutorial-introduction-to-web-apps)
 
 [haste-compiler](https://github.com/joelburget/haste-compiler)
+
+[New in-depth guide to stack](https://www.fpcomplete.com/blog/2015/08/new-in-depth-guide-stack)
