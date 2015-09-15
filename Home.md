@@ -7,3 +7,5 @@
 [haste-compiler](https://github.com/joelburget/haste-compiler)
 
 [New in-depth guide to stack](https://www.fpcomplete.com/blog/2015/08/new-in-depth-guide-stack)
+
+[Parallel and Concurrent Programming in Haskell](http://chimera.labs.oreilly.com/books/1230000000929/index.html)
