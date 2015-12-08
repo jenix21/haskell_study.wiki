@@ -1,5 +1,7 @@
 [Summer 2015 Haskell Class](https://github.com/michaelochurch/summer-2015-haskell-class) ***
 
+[The Front-End Functional Programming Revolution](https://docs.google.com/presentation/d/1mWg53OCeCCkmqvddNPABUkZb9Xz6v6SsMKmfSWJVLRw/edit#slide=id.p)
+
 [Why, Haskell](http://e.xtendo.org/haskell/ko/why/)
 
 [Small Crash-Course for Haskell](http://www.reddit.com/r/haskell/comments/3brzvz/small_crashcourse_for_haskell/)
