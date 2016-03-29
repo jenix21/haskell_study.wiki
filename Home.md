@@ -4,7 +4,7 @@
 
 [Small Crash-Course for Haskell](http://www.reddit.com/r/haskell/comments/3brzvz/small_crashcourse_for_haskell/)
 
-### Reads
+### Read
 
 [The Front-End Functional Programming Revolution](https://docs.google.com/presentation/d/1mWg53OCeCCkmqvddNPABUkZb9Xz6v6SsMKmfSWJVLRw/edit#slide=id.p) - [video](http://begriffs.com/posts/2015-11-30-functional-front-end-coding.html)
 
