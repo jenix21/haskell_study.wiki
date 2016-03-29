@@ -6,6 +6,8 @@
 
 ### Read
 
+[Monads to Machine Code (Part 1)](http://www.stephendiehl.com/posts/monads_machine_code.html)
+
 [The Front-End Functional Programming Revolution](https://docs.google.com/presentation/d/1mWg53OCeCCkmqvddNPABUkZb9Xz6v6SsMKmfSWJVLRw/edit#slide=id.p) - [video](http://begriffs.com/posts/2015-11-30-functional-front-end-coding.html)
 
 [Why, Haskell](http://e.xtendo.org/haskell/ko/why/)
